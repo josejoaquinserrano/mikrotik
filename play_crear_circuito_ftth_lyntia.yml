@@ -1,4 +1,3 @@
-
 - name: Crear VLAN del circuito
   community.routeros.api_modify:
     path: interface vlan
